@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Фильтрация пользователей</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .filters { display: flex; gap: 15px; margin-bottom: 20px; }
+        #spinner {
+            display: none;
+            width: 24px; height: 24px;
+            border: 4px solid #ccc;
+            border-top: 4px solid #333;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+        .user {
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 4px;
+        }
+        .inactive { color: #888; }
+    </style>
+</head>
+<body>
+<h2>Пользователи</h2>
+
+<div class="filters">
+    <label for="search"></label><input type="text" id="search" placeholder="Поиск по имени">
+    <label for="cityFilter"></label><select id="cityFilter">
+        <option value="">Все города</option>
+    </select>
+    <label>
+        <input type="checkbox" id="activeOnly"> Только активные
+    </label>
+</div>
+
+<div id="spinner"></div>
+<div id="users"></div>
+
+<script src="index2.js"></script>
+</body>
+</html>

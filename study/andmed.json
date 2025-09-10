@@ -1,0 +1,217 @@
+{
+  "kasutajad": [
+    {
+      "id": 1,
+      "nimi": "Mati Maasikas",
+      "email": "mati.maasikas@email.ee",
+      "telefon": "+372 5123 4567",
+      "linn": "Tallinn",
+      "amet": "Programmeerija",
+      "vanus": 28,
+      "palk": 2500,
+      "registreeritud": "2023-01-15",
+      "aktiivne": true,
+      "huvid": ["programmeerimine", "sport", "muusika"]
+    },
+    {
+      "id": 2,
+      "nimi": "Kadri Kask",
+      "email": "kadri.kask@email.ee",
+      "telefon": "+372 5234 5678",
+      "linn": "Tartu",
+      "amet": "Disainer",
+      "vanus": 31,
+      "palk": 2200,
+      "registreeritud": "2023-02-20",
+      "aktiivne": true,
+      "huvid": ["kunst", "fotograafia", "reisimine"]
+    },
+    {
+      "id": 3,
+      "nimi": "Peeter Pärn",
+      "email": "peeter.parn@email.ee",
+      "telefon": "+372 5345 6789",
+      "linn": "Pärnu",
+      "amet": "Müügijuht",
+      "vanus": 35,
+      "palk": 3000,
+      "registreeritud": "2022-11-10",
+      "aktiivne": false,
+      "huvid": ["müük", "golf", "kokkamine"]
+    },
+    {
+      "id": 4,
+      "nimi": "Anna Tamm",
+      "email": "anna.tamm@email.ee",
+      "telefon": "+372 5456 7890",
+      "linn": "Tallinn",
+      "amet": "Projektijuht",
+      "vanus": 29,
+      "palk": 2800,
+      "registreeritud": "2023-03-05",
+      "aktiivne": true,
+      "huvid": ["projektihaldus", "jooks", "lugemine"]
+    },
+    {
+      "id": 5,
+      "nimi": "Jaan Jõgi",
+      "email": "jaan.jogi@email.ee",
+      "telefon": "+372 5567 8901",
+      "linn": "Narva",
+      "amet": "Süsteemiadministraator",
+      "vanus": 42,
+      "palk": 2600,
+      "registreeritud": "2022-08-18",
+      "aktiivne": true,
+      "huvid": ["tehnoloogia", "kalastamine", "matkamine"]
+    },
+    {
+      "id": 6,
+      "nimi": "Liina Lepp",
+      "email": "liina.lepp@email.ee",
+      "telefon": "+372 5678 9012",
+      "linn": "Viljandi",
+      "amet": "Turundaja",
+      "vanus": 26,
+      "palk": 2100,
+      "registreeritud": "2023-04-12",
+      "aktiivne": true,
+      "huvid": ["turundus", "tantsimine", "käsitöö"]
+    },
+    {
+      "id": 7,
+      "nimi": "Mart Metsa",
+      "email": "mart.metsa@email.ee",
+      "telefon": "+372 5789 0123",
+      "linn": "Rakvere",
+      "amet": "Arendaja",
+      "vanus": 33,
+      "palk": 2700,
+      "registreeritud": "2022-12-03",
+      "aktiivne": false,
+      "huvid": ["arendus", "rattasõit", "filmivaatamine"]
+    },
+    {
+      "id": 8,
+      "nimi": "Tiina Toomik",
+      "email": "tiina.toomik@email.ee",
+      "telefon": "+372 5890 1234",
+      "linn": "Kuressaare",
+      "amet": "Analüütik",
+      "vanus": 27,
+      "palk": 2400,
+      "registreeritud": "2023-01-28",
+      "aktiivne": true,
+      "huvid": ["andmeanalüüs", "ujumine", "kokandus"]
+    }
+  ],
+  "tooted": [
+    {
+      "id": 101,
+      "nimi": "Sülearvuti Dell XPS",
+      "hind": 1299.99,
+      "kategooria": "Elektroonika",
+      "laos": 15,
+      "kirjeldus": "Kiire ja kerge sülearvuti tööks ja õppimiseks",
+      "pilt": "dell-xps.jpg",
+      "lisatud": "2023-03-15"
+    },
+    {
+      "id": 102,
+      "nimi": "iPhone 14",
+      "hind": 899.99,
+      "kategooria": "Telefon",
+      "laos": 8,
+      "kirjeldus": "Uusim iPhone mudel kõigi funktsioonidega",
+      "pilt": "iphone-14.jpg",
+      "lisatud": "2023-04-01"
+    },
+    {
+      "id": 103,
+      "nimi": "Nike Running Shoes",
+      "hind": 129.99,
+      "kategooria": "Sport",
+      "laos": 23,
+      "kirjeldus": "Mugavad jooksujalatsid igapäevaseks spordiks",
+      "pilt": "nike-shoes.jpg",
+      "lisatud": "2023-02-20"
+    },
+    {
+      "id": 104,
+      "nimi": "Kohvimasin Delonghi",
+      "hind": 299.99,
+      "kategooria": "Köögitehnika",
+      "laos": 5,
+      "kirjeldus": "Professionaalne kohvimasin kodu jaoks",
+      "pilt": "delonghi-coffee.jpg",
+      "lisatud": "2023-03-10"
+    },
+    {
+      "id": 105,
+      "nimi": "Raamat: JavaScript Alused",
+      "hind": 29.99,
+      "kategooria": "Raamatud",
+      "laos": 50,
+      "kirjeldus": "Põhjalik õpik JavaScripti õppimiseks",
+      "pilt": "js-book.jpg",
+      "lisatud": "2023-01-05"
+    }
+  ],
+  "ilm": {
+    "linn": "Tallinn",
+    "temperatuur": 18,
+    "kirjeldus": "Päikeseline",
+    "niiskus": 65,
+    "tuul": {
+      "kiirus": 12,
+      "suund": "Lääne"
+    },
+    "prognoos": [
+      {
+        "päev": "Esmaspäev",
+        "max_temp": 20,
+        "min_temp": 12,
+        "kirjeldus": "Osaliselt pilves"
+      },
+      {
+        "päev": "Teisipäev", 
+        "max_temp": 22,
+        "min_temp": 14,
+        "kirjeldus": "Päikeseline"
+      },
+      {
+        "päev": "Kolmapäev",
+        "max_temp": 19,
+        "min_temp": 11,
+        "kirjeldus": "Vihmane"
+      }
+    ],
+    "uuendatud": "2023-09-07T10:30:00Z"
+  },
+  "statistika": {
+    "lehekülge_külastusi": 15347,
+    "registreeritud_kasutajaid": 8,
+    "aktiivseid_kasutajaid": 6,
+    "tellimusi_kokku": 156,
+    "keskmine_tellimuse_summa": 89.50,
+    "populaarsemad_linnad": [
+      {"linn": "Tallinn", "kasutajaid": 2},
+      {"linn": "Tartu", "kasutajaid": 1},
+      {"linn": "Pärnu", "kasutajaid": 1},
+      {"linn": "Narva", "kasutajaid": 1},
+      {"linn": "Viljandi", "kasutajaid": 1},
+      {"linn": "Rakvere", "kasutajaid": 1},
+      {"linn": "Kuressaare", "kasutajaid": 1}
+    ]
+  },
+  "seaded": {
+    "saidi_nimi": "Minu Veebirakendus",
+    "versioon": "1.2.3",
+    "keeled": ["eesti", "inglise", "vene"],
+    "vaikimisi_keel": "eesti",
+    "maksimum_faili_suurus": "10MB",
+    "lubatud_failitüübid": ["jpg", "png", "pdf", "doc"],
+    "hooldus_režiim": false,
+    "uuendatud": "2023-09-01T00:00:00Z"
+  }
+}
